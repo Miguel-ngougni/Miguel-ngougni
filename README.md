@@ -112,7 +112,6 @@ des applications et des infrastructures.
 | Projet | Domaine | Statut |
 |---|---|---|
 | [FoodShare](https://github.com/Miguel-ngougni/Foods-Share-Master) | Développement Full-Stack | Publié |
-| Oasis d'Afrique | Application e-commerce | À documenter |
 | Sécurisation d'un serveur Linux | Sécurité des systèmes | À documenter |
 | Configuration de pfSense | Sécurité réseau | À documenter |
 | Supervision avec Wazuh | SIEM et sécurité | À documenter |
